@@ -4,12 +4,14 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:paddingVertical="16dp"
-    android:paddingHorizontal="8dp">
+    android:paddingHorizontal="8dp"
+    android:background="@color/white">
     <EditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter Title"
         android:id="@+id/etTitle"
+        android:textColor="@color/black"
         />
     <EditText
         android:layout_width="match_parent"
@@ -17,5 +19,6 @@
         android:hint="Enter Description"
         android:id="@+id/etDescription"
         android:layout_marginTop="16dp"
+        android:textColor="@color/black"
         />
 </LinearLayout>
